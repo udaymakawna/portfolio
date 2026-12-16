@@ -36,5 +36,5 @@ then visit http://127.0.0.1:8765/
 - Email: udaymakawna@gmail.com
 - Discord: udaymakawna
 - GitHub: https://github.com/udaymakawna
-- X: https://x.com/udaymak7
+- X: https://x.com/udaymakawna
 - LinkedIn: https://www.linkedin.com/in/uday-makawna
